@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zonghang Li's portfolio for networking and distributed computing.">
+  <title>Zonghang Li | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="name" href="#top">Zonghang Li</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#notes">Notes</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section id="about" class="intro">
+      <p class="subject">Networking and Distributed Computing</p>
+      <h1>Zonghang Li</h1>
+      <p>This portfolio brings together my CSI205TC coursework projects on network protocols, distributed data processing and machine learning.</p>
+      <a class="button" href="#projects">View projects</a>
+    </section>
+    <section id="projects">
+      <h2>Course projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Video over TCP and UDP</h3>
+          <p>A Python socket project that sends image frames and checks delivery, timing and the differences between the two protocols.</p>
+        </article>
+        <article>
+          <h3>Word counting</h3>
+          <p>A small Python MapReduce example and implementations for Hadoop and Spark with the same token rules and input.</p>
+        </article>
+        <article>
+          <h3>Spark classification</h3>
+          <p>A dataset is prepared, split for training and testing, and evaluated with a confusion matrix.</p>
+        </article>
+      </div>
+    </section>
+    <section id="notes" class="notes">
+      <h2>Notes from the module</h2>
+      <dl>
+        <div><dt>DNS</dt><dd>Resolves a hostname so the client can reach the service using an IP address.</dd></div>
+        <div><dt>Transport</dt><dd>TCP offers an ordered byte stream, while UDP sends individual datagrams.</dd></div>
+        <div><dt>Shuffle</dt><dd>Moves records between partitions so that values with the same key can be combined.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="wrap">Zonghang Li | CSI205TC</div></footer>
+</body>
+</html>
